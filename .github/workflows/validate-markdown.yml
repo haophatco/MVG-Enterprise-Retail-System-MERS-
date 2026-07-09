@@ -1,0 +1,21 @@
+name: Validate Markdown
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: List repository files
+        run: find . -name '*.md' | sort
+      - name: Check required root files
+        run: |
+          test -f README.md
+          test -f ENTERPRISE_ARCHITECTURE.md
+          test -f DOCUMENT_CODING_STANDARD.md
+          test -f MASTER_DATA_DICTIONARY.md
+          test -f KPI_LIBRARY.md
