@@ -45,7 +45,7 @@ Nội dung dưới đây là bản nháp để CEO chỉnh và duyệt.
 |---|---|
 | Brand Purpose | Giúp khách hàng nhìn rõ hơn, sống tự tin hơn và trải nghiệm dịch vụ mắt kính đáng tin cậy hơn. |
 | Brand Belief | Chăm sóc thị lực không chỉ là bán kính, mà là kết hợp giữa chuyên môn, thẩm mỹ, niềm tin và trải nghiệm. |
-| Brand Promise | Mắt Việt mang đến giải pháp thị lực và mắt kính chuẩn mực, đáng tin cậy, nhất quán và phù hợp với phong cách sống của khách hàng. |
+| Brand Promise | Mắt Việt mang đến giải pháp thị lực và mắt kính chuẩn mực Essilor Vision Care, đáng tin cậy, nhất quán và phù hợp với phong cách sống của khách hàng. |
 | Customer Promise | Mỗi khách hàng được tư vấn rõ ràng, đo khám cẩn trọng, chọn sản phẩm phù hợp và được chăm sóc sau bán hàng có trách nhiệm. |
 | Brand Personality | Chuyên nghiệp, đáng tin cậy, tinh tế, gần gũi, hiện đại. |
 | Brand Role | Người cố vấn thị lực và phong cách cho khách hàng. |
@@ -56,7 +56,7 @@ Nội dung dưới đây là bản nháp để CEO chỉnh và duyệt.
 |---|---|---|
 | Trust First | Niềm tin là nền tảng của mọi tương tác. | Tư vấn phải minh bạch, không ép bán. |
 | Clinical Confidence | Khách hàng phải cảm nhận được chuyên môn thị lực. | Khu Vision Care, thiết bị và quy trình đo khám phải chuẩn hóa. |
-| Style With Guidance | Thời trang phải đi cùng tư vấn phù hợp. | Nhân viên cần hiểu khuôn mặt, lifestyle và nhu cầu sử dụng. |
+| Style With Guidance | Thời trang phải đi cùng tư vấn thương hiệu sản phẩm phù hợp phong cách và cá nhân hóa. | Nhân viên cần hiểu khuôn mặt, lifestyle và nhu cầu sử dụng phong cách sống. |
 | Consistent Care | Cửa hàng nào cũng phải cho trải nghiệm cốt lõi giống nhau. | SOP, training, audit và dashboard phải đo được. |
 | After-Sales Responsibility | Bán hàng không kết thúc ở giao dịch. | Bảo hành, điều chỉnh kính và chăm sóc lại phải có quy trình. |
 
@@ -65,7 +65,7 @@ Nội dung dưới đây là bản nháp để CEO chỉnh và duyệt.
 | Principle | Meaning | RDS Impact |
 |---|---|---|
 | Clarity | Không gian phải dễ hiểu và dễ điều hướng. | Layout, signage, lighting và zoning phải rõ. |
-| Trust | Không gian phải tạo cảm giác chuyên nghiệp và đáng tin. | Vision Care zone cần sạch, sáng, chuẩn và có tính y khoa. |
+| Trust | Không gian phải tạo cảm giác chuyên nghiệp ấm áp dễ lựa chọn và đáng tin. | Vision Care zone cần sạch, sáng, chuẩn và có tính y khoa, trưng bày brand đúng chuẩn, facing. |
 | Premium Accessibility | Cao cấp nhưng không xa cách. | Material, lighting và service counter cân bằng giữa sang trọng và thân thiện. |
 | Modular Consistency | Mỗi cửa hàng là assembly từ module chuẩn. | Prototype và component library là bắt buộc. |
 | Brand Memory | Cửa hàng phải để lại dấu ấn nhận diện. | Facade, color, material, scent, music và service ritual phải đồng bộ. |
@@ -115,3 +115,4 @@ Nội dung dưới đây là bản nháp để CEO chỉnh và duyệt.
 | Version | Date | Change | Owner |
 |---|---|---|---|
 | 0.1.0 | 2026-07-10 | Initial draft for CEO review | Enterprise Architect |
+
